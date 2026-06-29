@@ -56,18 +56,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
-            <h4 className="font-bold mb-6 text-sm tracking-wider uppercase text-white/50">フレーバー</h4>
-            <ul className="space-y-4">
-              {siteData.flavors.map((flavor) => (
-                <li key={flavor.name}>
-                  <Link href="/#flavors" className="text-brand-light/80 hover:text-white transition-colors">
-                    {flavor.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+        
 
           <div>
             <h4 className="font-bold mb-6 text-sm tracking-wider">最高のお得な情報をチェック</h4>
@@ -79,9 +68,9 @@ export function Footer() {
                 suppressHydrationWarning
                 type="email" 
                 placeholder="メールアドレス" 
-                className="bg-transparent px-4 py-3 outline-none flex-grow text-sm"
+                className="bg-transparent px-1 py-3 outline-none flex-grow text-sm"
               />
-              <button suppressHydrationWarning className="bg-[#FFD700] text-brand-brown font-bold px-6 py-3 text-sm hover:bg-[#FFD700]/90 transition-colors">
+              <button suppressHydrationWarning className="bg-[#FFD700] text-brand-brown font-bold px-1 py-3 text-[0.8rem] hover:bg-[#FFD700]/90 transition-colors">
                 登録
               </button>
             </form>

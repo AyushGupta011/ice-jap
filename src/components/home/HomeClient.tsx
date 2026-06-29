@@ -88,7 +88,7 @@ export function HomeClient() {
       // 3. Story -> Ingredients Arch
       gsap.fromTo(iceCreamRef.current,
         {
-          x: "20vw",
+          x: "20 vw",
           y: "5vh",
           scale: 0.8,
           rotation: 10,
